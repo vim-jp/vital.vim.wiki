@@ -1,4 +1,4 @@
-Maintainer table
+<h2>Maintainer table</h2>
 
 <table border=1>
   <tr>
@@ -8,6 +8,7 @@ Maintainer table
     <th>7.3 - terminal</th>
     <th>7.3 - gui</th>
   </tr>
+  <tr></tr>
   <tr>
     <th>Linux</th>
     <td>ujihisa (server)</td>
