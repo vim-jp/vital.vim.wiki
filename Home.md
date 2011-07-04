@@ -8,7 +8,9 @@
     <th>7.3 - terminal</th>
     <th>7.3 - gui</th>
   </tr>
-  <tr></tr>
+  <tr>
+    <td colspan="4">
+  </tr>
   <tr>
     <th>Linux</th>
     <td>ujihisa (server)</td>
