@@ -1,1 +1,5 @@
-Welcome to the vital.vim wiki!
+<table border=1>
+<tr>
+<td>hi</td>
+</tr>
+</table>
