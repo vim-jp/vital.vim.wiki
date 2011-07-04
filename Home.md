@@ -26,10 +26,24 @@
     <td>-</td>
   </tr>
   <tr>
-    <th>Mac</th>
-    <td>ujihisa (client)</td>
-    <td>ujihisa (client)</td>
-    <td>(MacVim) ujihisa (client)</td>
-    <td>(MacVim) ujihisa (client)</td>
+    <th>Windows Kaoriya</th>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th>MacVim</th>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <th>MacVim Kaoriya</th>
+    <td>ujihisa</td>
+    <td>ujihisa</td>
+    <td>ujihisa</td>
+    <td>ujihisa</td>
   </tr>
 </table>
