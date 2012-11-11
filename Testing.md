@@ -15,6 +15,10 @@
      * ドキュメントに埋め込まれたコードが実装と矛盾しないことを保証する
      * 何を作ろうとしているのか明確化するためのAPI試行錯誤
    * 対象はモジュールとかライブラリとか文章化を必要とするinterface
+   * 他の言語での例
+     * 本家 http://docs.python.org/3.3/library/doctest.html
+     * Haskell でのdoctest https://github.com/sol/doctest-haskell
+     * document側での例 http://sphinx-users.jp/doc10/ext/doctest.html
  * unittest / spec系
    * そこそこ厳格に仕様を表現
    * 対象はモジュールとかライブラリとか
