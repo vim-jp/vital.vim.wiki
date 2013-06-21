@@ -47,3 +47,12 @@
     <td>ujihisa</td>
   </tr>
 </table>
+
+## Plugins that use vital.vim
+
+### ProcessManager
+
+* quickrun (runner/process_manager)
+* ujihisa/unite-ruby-require (pullreqしてmerge待ち)
+* ujihisa/vim-ref (まだpullreqできるレベルに安定してない)
+* ujihisa/unite-build (under development; work in progress)
