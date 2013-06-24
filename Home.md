@@ -52,8 +52,8 @@
 
 ### ProcessManager
 
-* quickrun (runner/process_manager)
-* ujihisa/unite-ruby-require (pullreqしてmerge待ち)
+* quickrun (runner/process_manager; thanks ujihisa's patches!)
+* rhysd/unite-ruby-require (thanks ujihisa's patches!)
 * ujihisa/vim-ref (まだpullreqできるレベルに安定してない)
 * ujihisa/unite-build (under development; work in progress)
 
