@@ -18,7 +18,7 @@ autoload/vital/__latest__/Web/HTTP.vim
 
 ## 関数名
 
-関数名には `sname_case` を使用する。
+関数名には `snake_case` を使用する。
 
 ```
 Data.String.common_head
