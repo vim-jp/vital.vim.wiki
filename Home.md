@@ -58,4 +58,4 @@
 * ujihisa/unite-build (under development; work in progress)
 
 ### Process
-* raa0121/vim-ulilith(Prosses.has_vimproc)
+* raa0121/vim-ulilith(Process.has_vimproc)
