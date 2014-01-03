@@ -40,7 +40,40 @@ vital.vim はライブラリであるため、エラーの通知は例外を投�
 ## 空行
 
 - 関数定義の間に一行の空行を入れる。
+```vim
+" NG
+function! s:hoge()
+	
+endfunction
+function! s:foo()
+	
+endfunction
+
+" OK
+function! s:hoge()
+	
+endfunction
+
+" 空行を入れる
+
+function! s:foo()
+	
+endfunction
+```
 - `function`の直後、`endfunction`の直前に空行を入れない。
+```vim
+" NG
+function! s:hoge()
+
+	let value = 10
+
+endfunction
+
+" OK
+function! s:hoge()
+	let value = 10
+endfunction
+```
 
 ## `l:`をつけるかつけないか
 
