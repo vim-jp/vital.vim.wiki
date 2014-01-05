@@ -99,7 +99,7 @@ endfunction
 これは、`count` が `v:count` と同等であり混乱を避けるためである。
 
 ```vim
-function! s:()
+function! s:func()
     " OK
     " ローカル変数で count を使用する場合は
     " l: を付属させる
