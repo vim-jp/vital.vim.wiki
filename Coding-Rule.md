@@ -85,11 +85,40 @@ endfunction
 
 ## Don't use `l:` for local variables
 
-`l:`はつけない。ただし以下の場合のみつける。
+ローカル変数を使用する場合 `l:`はつけない。
+
+ただし以下の場合のみつける。
 
 * buffer localなoptionの値を参照するとき (例: `&l:include`)
+* ローカル変数 `count` を使用するとき (例: `let l:count = 10`)
 
-なお、`count`という名前の変数の使用を禁止する。これは`v:count`の特別な仕様の罠を回避するためであり、`v:count`を利用する際は`count`ではなく必ず`v:count`を使用する。
+## `count` という変数名を参照してはいけない
+
+`count` という変数名を参照する場合は必ず `l:count` か `v:count` を使用し、`count` という変数名を直接参照してはいけない。
+
+これは、`count` が `v:count` と同等であり混乱を避けるためである。
+
+```vim
+function! s:()
+    " OK
+    " ローカル変数で count を使用する場合は
+    " l: を付属させる
+    let l:count = 10
+
+    " NG
+    " count を参照する場合は v: か l: を付属させる
+    " この場合は v:count が参照される
+    echo count
+
+    " OK
+    " l:count を参照する
+    echo l:count
+
+    " OK
+    " v:count を参照する
+    echo v:count
+endfunction
+```
 
 ## object-orientedなインタフェースを提供するか (例: `new`して得た辞書がいろいろ関数を所持している)
 
