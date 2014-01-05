@@ -87,7 +87,7 @@ endfunction
 
 ローカル変数を使用する場合 `l:`はつけない。
 
-ただし以下の場合のみつける。
+ただし、以下の場合は `l:` を使用する。
 
 * buffer localなoptionの値を参照するとき (例: `&l:include`)
 * ローカル変数 `count` を使用するとき (例: `let l:count = 10`)
