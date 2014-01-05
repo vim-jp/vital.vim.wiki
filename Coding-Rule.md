@@ -85,7 +85,7 @@ endfunction
 
 ## Don't use `l:` for local variables
 
-ローカル変数を使用する場合 `l:`はつけない。
+ローカル変数を使用する場合は `l:`をつけない。
 
 ただし、以下の場合は `l:` を使用する。
 
