@@ -2,14 +2,16 @@
 ここの内容は今のところ叩き台レベルであり、今後変更される可能性がある。(TODO 早めに議論して fix できる部分から fix させていく)
 
 ## Indentation
-スペース2文字でインデントを行う。
-このために以下の modeline を全てのスクリプトファイルに追加する。
+
+Use 2 speces.
+Use the following `modeline` against all Vim scripts.
 
 ```vim
 " vim: tabstop=2 shiftwidth=2 expandtab
 ```
 
 ## Exceptions
+
 vital.vim はライブラリであるため、エラーの通知は例外を投げることで行う。直接 `:echo` などをしてはいけない。
 例外を投げる場合は、`vital: {module-name}: ` と言う prefix を付ける。
 
@@ -30,6 +32,7 @@ vital.vim はライブラリであるため、エラーの通知は例外を投�
 Always in English.
 
 ### Folding comments
+
 折り畳みコメント(`" {{{` のようなもの) は基本的に付けない。
 
 ## Abbreviation of commands/options
@@ -85,9 +88,9 @@ endfunction
 
 ## Don't use `l:` for local variables
 
-ローカル変数を使用する場合は `l:`をつけない。
+Don't add `l:` prefix against local variables.
 
-ただし、以下の場合は `l:` を使用する。
+Exceptions when you must use `l:` are
 
 * buffer localなoptionの値を参照するとき (例: `&l:include`)
 * ローカル変数 `count` を使用するとき (例: `let l:count = 10`)
