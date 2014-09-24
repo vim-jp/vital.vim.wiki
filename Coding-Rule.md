@@ -44,7 +44,7 @@ Always in English.
 
 ## Naming
 
-関数名、変数名はcamelCaseではなくunderscoreにする
+関数名、変数名は camelCase ではなく snake_case にする
 
 * 悪い例: `thisIsAPen()`
 * 良い例: `this_is_a_pen()`
