@@ -44,44 +44,70 @@ Always in English.
 
 ## Naming
 
-関数名、変数名は camelCase ではなく snake_case にする
+関数名、変数名は camelCase ではなく snake_case にする。
 
 * 悪い例: `thisIsAPen()`
 * 良い例: `this_is_a_pen()`
+
+## Function Definition
+
+`:function` コマンドには必ず `!` を付ける。
+
+```vim
+" NG
+function s:hoge() abort
+endfunction
+
+" OK
+function! s:hoge() abort	
+endfunction
+```
+
+関数には必ず `abort` フラグを付ける。
+
+```vim
+" NG
+function! s:hoge()
+endfunction
+
+" OK
+function! s:hoge() abort	
+endfunction
+```
 
 ## Empty lines
 
 - 関数定義の間に一行の空行を入れる。
 ```vim
 " NG
-function! s:hoge()
+function! s:hoge() abort
 	
 endfunction
-function! s:foo()
+function! s:foo() abort
 	
 endfunction
 
 " OK
-function! s:hoge()
+function! s:hoge() abort
 	
 endfunction
 
 " Insert an empty line between functions
-function! s:foo()
+function! s:foo() abort
 	
 endfunction
 ```
 - `function`の直後、`endfunction`の直前に空行を入れない。
 ```vim
 " NG
-function! s:hoge()
+function! s:hoge() abort
 
   let value = 10
 
 endfunction
 
 " OK
-function! s:hoge()
+function! s:hoge() abort
   let value = 10
 endfunction
 ```
@@ -102,7 +128,7 @@ Exceptions when you must use `l:` are
 これは、`count` が `v:count` と同等であり混乱を避けるためである。
 
 ```vim
-function! s:func()
+function! s:func() abort
     " OK
     " ローカル変数で count を使用する場合は
     " l: を付属させる
