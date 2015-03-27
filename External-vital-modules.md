@@ -5,3 +5,17 @@ The following external vital modules are also available. Feel free to edit this 
 - [vital-ArgumentParser](https://github.com/lambdalisue/vital-ArgumentParser) An enhanced argument (option) parser
 - [vital-System-Cache-Unified](https://github.com/lambdalisue/vital-System-Cache-Unified) An unified cache system
 - [vital-VCS-Git](https://github.com/lambdalisue/vital-VCS-Git) A Git manipulation library
+
+## How to use external vital module
+
+Install an external vital module (e.g. `vital-ArgumentParser`), using neobundle.vim or other vim plugin managers is strongly recommended.
+
+```vim
+NeoBundle 'lambdalisue/vital-ArgumentParser'
+```
+
+Then execute `Vitalize` as usual like:
+
+```vim
+:Vitalize --name=your_plugin_name . +ArgumentParser
+```
