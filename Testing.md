@@ -1,3 +1,6 @@
+# 以下の議論はthemis導入前のものです
+
+
 # ことの始まり
  * issue #13 spec がイケてないのをなんとかしたい https://github.com/vim-jp/vital.vim/issues/13
  * 「specがいけてない」とは？
