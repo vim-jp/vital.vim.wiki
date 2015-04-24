@@ -6,7 +6,7 @@ The following external vital modules are also available. Feel free to edit this 
 - [vital-System-Cache-Unified](https://github.com/lambdalisue/vital-System-Cache-Unified) An unified cache system
 - [vital-VCS-Git](https://github.com/lambdalisue/vital-VCS-Git) A Git manipulation library
 - [vital-reunions](https://github.com/osyo-manga/vital-reunions) Async processing frame work
-- [underscore.vim](https://github.com/haya14busa/underscore.vim) A vim script library provides a whole mess of useful functional programming helpers
+- [underscore.vim](https://github.com/haya14busa/underscore.vim) Provide a whole mess of useful functional programming helpers
 - [vital-string-interpolation](https://github.com/haya14busa/vital-string-interpolation) String interpolation library
 
 ## How to use external vital module
