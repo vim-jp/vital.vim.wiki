@@ -1,52 +1,6 @@
-<h2>Maintainer table</h2>
+## Maintainer
 
-<table border=1>
-  <tr>
-    <th>version - cui/gui</th>
-    <th>7.2 - terminal</th>
-    <th>7.2 - gui</th>
-    <th>7.3 - terminal</th>
-    <th>7.3 - gui</th>
-  </tr>
-  <tr>
-    <td colspan="4">
-  </tr>
-  <tr>
-    <th>Linux</th>
-    <td>ujihisa (server)</td>
-    <td>-</td>
-    <td>ujihisa (server)</td>
-    <td>-</td>
-  </tr>
-  <tr>
-    <th>Windows</th>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-  </tr>
-  <tr>
-    <th>Windows Kaoriya</th>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-  </tr>
-  <tr>
-    <th>MacVim</th>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-    <td>-</td>
-  </tr>
-  <tr>
-    <th>MacVim Kaoriya</th>
-    <td>ujihisa</td>
-    <td>ujihisa</td>
-    <td>ujihisa</td>
-    <td>ujihisa</td>
-  </tr>
-</table>
+See the help of each module.
 
 ## Plugins that use vital.vim
 
