@@ -28,7 +28,7 @@ vitalizer: Add s:echoerr()
     * see above
 - Write a test
     * see `vital.vim/test/README.md`
-- (Write Changelog)
+- (Write a Changelog)
     * 既存の関数の挙動を変更する場合には `vital.vim/Changes` に記述する
     * 記述した情報が `:Vitalize` 実行時に表示される
 
