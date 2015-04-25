@@ -1,4 +1,4 @@
-## モジュール名
+## Module names
 
 モジュール名は大文字で始まる `CamelCase` を用いる。階層を `.` で区切ることができる。
 
@@ -7,7 +7,7 @@ Data.String
 Web.HTTP
 ```
 
-## ファイル名
+## File names
 
 ファイル名はモジュール名と同じものを使う。モジュールの階層構造とディレクトリが一致するようにする。
 
@@ -16,7 +16,7 @@ autoload/vital/__latest__/Data/String.vim
 autoload/vital/__latest__/Web/HTTP.vim
 ```
 
-## 関数名
+## Function names
 
 関数名には `snake_case` を使用する。
 
