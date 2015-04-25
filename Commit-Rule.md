@@ -29,7 +29,7 @@ vitalizer: Add s:echoerr()
 3. コミットログの書式
     * 前節参照
 4. テストを書く
-    * `vital/spec/README.md` 参照
+    * `vital.vim/test/README.md` 参照
 
 * see http://lingr.com/room/vim/archives/2013/07/13#message-15897233
 
