@@ -118,8 +118,8 @@ Don't add `l:` prefix against local variables.
 
 Exceptions when you must use `l:` are
 
-* buffer localなoptionの値を参照するとき (例: `&l:include`)
-* ローカル変数 `count` を使用するとき (例: `let l:count = 10`)
+* buffer localなoptionの値を参照するとき (Example: `&l:include`)
+* ローカル変数 `count` を使用するとき (Example: `let l:count = 10`)
 
 ## `count` という変数名を参照してはいけない
 
