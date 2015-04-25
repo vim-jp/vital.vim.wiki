@@ -39,26 +39,26 @@ Always in English.
 
 コマンド名・オプション名は省略してはいけない。
 
-* 悪い例: `fun ...`, `&tw`
-* 良い例: `function ...`, `&textwidth`
+* Bad example: `fun ...`, `&tw`
+* Good example: `function ...`, `&textwidth`
 
 ## Naming
 
 関数名、変数名は camelCase ではなく snake_case にする。
 
-* 悪い例: `thisIsAPen()`
-* 良い例: `this_is_a_pen()`
+* Bad example: `thisIsAPen()`
+* Good example: `this_is_a_pen()`
 
 ## Function Definition
 
 `:function` コマンドには必ず `!` を付ける。
 
 ```vim
-" NG
+" Bad
 function s:hoge() abort
 endfunction
 
-" OK
+" Good
 function! s:hoge() abort	
 endfunction
 ```
@@ -66,11 +66,11 @@ endfunction
 関数には必ず `abort` フラグを付ける。
 
 ```vim
-" NG
+" Bad
 function! s:hoge()
 endfunction
 
-" OK
+" Good
 function! s:hoge() abort	
 endfunction
 ```
@@ -79,7 +79,7 @@ endfunction
 
 - 関数定義の間に一行の空行を入れる。
 ```vim
-" NG
+" Bad
 function! s:hoge() abort
 	
 endfunction
@@ -87,7 +87,7 @@ function! s:foo() abort
 	
 endfunction
 
-" OK
+" Good
 function! s:hoge() abort
 	
 endfunction
@@ -99,14 +99,14 @@ endfunction
 ```
 - `function`の直後、`endfunction`の直前に空行を入れない。
 ```vim
-" NG
+" Bad
 function! s:hoge() abort
 
   let value = 10
 
 endfunction
 
-" OK
+" Good
 function! s:hoge() abort
   let value = 10
 endfunction
@@ -129,21 +129,21 @@ Exceptions when you must use `l:` are
 
 ```vim
 function! s:func() abort
-    " OK
+    " Good
     " ローカル変数で count を使用する場合は
     " l: を付属させる
     let l:count = 10
 
-    " NG
+    " Bad
     " count を参照する場合は v: か l: を付属させる
     " この場合は v:count が参照される
     echo count
 
-    " OK
+    " Good
     " l:count を参照する
     echo l:count
 
-    " OK
+    " Good
     " v:count を参照する
     echo v:count
 endfunction
