@@ -27,9 +27,9 @@ vitalizer: Add s:echoerr()
 - Commit message format
     * see above
 - Write a test
-    * see `vital.vim/test/README.md`
+    * see [`vital.vim/test/README.md`](https://github.com/vim-jp/vital.vim/blob/master/test/README.md)
 - (Write a Changelog)
-    * 既存の関数の挙動を変更する場合には `vital.vim/Changes` に記述する
+    * 既存の関数の挙動を変更する場合には [`vital.vim/Changes`](https://github.com/vim-jp/vital.vim/blob/master/Changes) に記述する
     * 記述した情報が `:Vitalize` 実行時に表示される
 
 see http://lingr.com/room/vim/archives/2013/07/13#message-15897233
