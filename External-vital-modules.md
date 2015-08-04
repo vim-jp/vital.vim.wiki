@@ -1,13 +1,13 @@
 The following external vital modules are also available. Feel free to edit this page to share your external vital module.
 
-- [vital-over](https://github.com/osyo-manga/vital-over) A command line framework
-- [vital-unlocker](https://github.com/osyo-manga/vital-unlocker) A library for helping to store/restore configurations
-- [vital-ArgumentParser](https://github.com/lambdalisue/vital-ArgumentParser) An enhanced argument (option) parser
-- [vital-System-Cache-Unified](https://github.com/lambdalisue/vital-System-Cache-Unified) An unified cache system
-- [vital-VCS-Git](https://github.com/lambdalisue/vital-VCS-Git) A Git manipulation library
-- [vital-reunions](https://github.com/osyo-manga/vital-reunions) Async processing frame work
-- [underscore.vim](https://github.com/haya14busa/underscore.vim) Provide a whole mess of useful functional programming helpers
-- [vital-string-interpolation](https://github.com/haya14busa/vital-string-interpolation) String interpolation library
+- [osyo-manga/vital-over](https://github.com/osyo-manga/vital-over) A command line framework
+- [osyo-manga/vital-unlocker](https://github.com/osyo-manga/vital-unlocker) A library for helping to store/restore configurations
+- [lambdalisue/vital-ArgumentParser](https://github.com/lambdalisue/vital-ArgumentParser) An enhanced argument (option) parser
+- [lambdalisue/vital-System-Cache-Unified](https://github.com/lambdalisue/vital-System-Cache-Unified) An unified cache system
+- [lambdalisue/vital-VCS-Git](https://github.com/lambdalisue/vital-VCS-Git) A Git manipulation library
+- [osyo-manga/vital-reunions](https://github.com/osyo-manga/vital-reunions) Async processing frame work
+- [haya14busa/underscore.vim](https://github.com/haya14busa/underscore.vim) Provide a whole mess of useful functional programming helpers
+- [haya14busa/vital-string-interpolation](https://github.com/haya14busa/vital-string-interpolation) String interpolation library
 
 ## How to use external vital module
 
