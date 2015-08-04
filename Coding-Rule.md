@@ -3,7 +3,7 @@
 
 ## Indentation
 
-Use 2 speces.
+Use 2 spaces.
 Use the following `modeline` against all Vim scripts.
 
 ```vim
