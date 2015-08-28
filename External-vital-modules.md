@@ -8,6 +8,7 @@ The following external vital modules are also available. Feel free to edit this 
 - [osyo-manga/vital-reunions](https://github.com/osyo-manga/vital-reunions) Async processing frame work
 - [haya14busa/underscore.vim](https://github.com/haya14busa/underscore.vim) Provide a whole mess of useful functional programming helpers
 - [haya14busa/vital-string-interpolation](https://github.com/haya14busa/vital-string-interpolation) String interpolation library
+- [haya14busa/vital-power-assert](https://github.com/haya14busa/vital-power-assert) Provides descriptive assertion messages with assertion function or :command
 
 ## How to use external vital module
 
