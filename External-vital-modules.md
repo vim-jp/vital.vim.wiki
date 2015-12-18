@@ -3,7 +3,6 @@ The following external vital modules are also available. Feel free to edit this 
 - [osyo-manga/vital-over](https://github.com/osyo-manga/vital-over) A command line framework
 - [osyo-manga/vital-unlocker](https://github.com/osyo-manga/vital-unlocker) A library for helping to store/restore configurations
 - [lambdalisue/vital-ArgumentParser](https://github.com/lambdalisue/vital-ArgumentParser) An enhanced argument (option) parser
-- [lambdalisue/vital-System-Cache-Unified](https://github.com/lambdalisue/vital-System-Cache-Unified) An unified cache system
 - [lambdalisue/vital-VCS-Git](https://github.com/lambdalisue/vital-VCS-Git) A Git manipulation library
 - [osyo-manga/vital-reunions](https://github.com/osyo-manga/vital-reunions) Async processing frame work
 - [haya14busa/underscore.vim](https://github.com/haya14busa/underscore.vim) Provide a whole mess of useful functional programming helpers
