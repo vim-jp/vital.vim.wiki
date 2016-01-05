@@ -119,13 +119,21 @@ Don't add `l:` prefix against local variables.
 Exceptions when you must use `l:` are
 
 * buffer localなoptionの値を参照するとき (Example: `&l:include`)
-* ローカル変数 `count` を使用するとき (Example: `let l:count = 10`)
+* `v:` と混同する名前の変数を使用するとき (Example: `let l:count = 10`)
 
-## `count` という変数名を参照してはいけない
+## `v:` と混同する変数名を参照してはいけない
 
-`count` という変数名を参照する場合は必ず `l:count` か `v:count` を使用し、`count` という変数名を直接参照してはいけない。
+具体的には以下の5つである。
 
-これは、`count` が `v:count` と同等であり混乱を避けるためである。
+- `count`
+- `errmsg`
+- `shell_error`
+- `this_session`
+- `version`
+
+これらの名前の変数は、スコープを明示しない場合は常に `v:` の変数が参照される。
+混乱を避けるため、`count` などの変数名を参照する場合は必ず `l:count` か `v:count` を使用し、`count` という変数名を直接参照してはいけない。
+特に `v:count`、`v:shell_error`、`v:version` は読み込み専用のため、代入するだけでエラーになる。
 
 ```vim
 function! s:func() abort
