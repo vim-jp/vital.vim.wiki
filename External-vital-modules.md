@@ -23,3 +23,85 @@ Then execute `Vitalize` as usual like:
 ```vim
 :Vitalize --name=your_plugin_name . +ArgumentParser
 ```
+
+## How to create external vital module
+
+If you want to create some vital modules, you can create it easily.
+This instruction describes some steps you have to do to create modules.
+
+### Create module directory structure
+
+All modules have common directory structure as below:
+
+```
++- autoload/
+|    +- vital/
+|         +- __latest__/
++- doc/
+```
+
+### Place module dependant files
+
+You have to place some files.
+For example, A `Foo` module has:
+
+```
++- autoload/
+|    +- vital/
+|         +- __latest__/
+|              Foo.vim
++- doc/
+|    +- vital-foo.txt
+```
+
+These files are:
+
+* autoload/vital/\_\_latest\_\_/Foo.vim
+
+    This file has any functions you want to export as you like.
+    All functions must be script local, vital loader will export all alphabetical prefixed functions and won't export all `_` prefixed functions.
+
+* doc/vital-foo.txt
+
+    This is a normal vim's help file.
+
+### Pre-defined functions
+
+There are pre-defined functions for vital loader.
+These functions tells module's meta data.
+
+* s:\_vital\_loaded(V) abort
+
+    This called once when vital is loaded.
+    You can setup some variables for other modules, or any initializations.
+
+    The parameter `V` is constructed vital loader.
+    You can import other vital modules via this variable.
+
+    The return value will be ignored.
+
+* s:\_vital\_depends() abort
+
+    This tells dependencies, will be used when `:Vitalize`.
+
+    The return value is a dictionary or a list.
+
+* s:\_vital\_created(module) abort
+
+    If you create instance-based module, this function is really useful.
+    This is the (fake) constructor for each module instance.
+    This called only once when instance is created.
+
+    When you want to export constant values, you can setup values in this function.
+
+    The parameter `module` is a new instance.
+
+    The return value will be ignored.
+
+### Rules
+
+TBD
+
+### Best practice
+
+TBD
