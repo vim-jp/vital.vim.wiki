@@ -36,9 +36,11 @@ All modules have common directory structure as below:
 ```
 +- autoload/
 |    +- vital/
-|         +- __latest__/
+|         +- __{name}__/
 +- doc/
 ```
+
+`{name}` is the same as the argument of `:Vitalize --name={name}`.
 
 ### Place module dependant files
 
@@ -48,7 +50,7 @@ For example, A `Foo` module has:
 ```
 +- autoload/
 |    +- vital/
-|         +- __latest__/
+|         +- __{name}__/
 |              Foo.vim
 +- doc/
 |    +- vital-foo.txt
@@ -56,7 +58,7 @@ For example, A `Foo` module has:
 
 These files are:
 
-* autoload/vital/\_\_latest\_\_/Foo.vim
+* autoload/vital/\_\_{name}\_\_/Foo.vim
 
     This file has any functions you want to export as you like.
     All functions must be script local, vital loader will export all alphabetical prefixed functions and won't export all `_` prefixed functions.
