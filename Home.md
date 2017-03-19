@@ -4,12 +4,12 @@ See the help of each module.
 
 ## Plugins that use vital.vim
 
-### ProcessManager
+### ConcurrentProcess
 
-* quickrun (runner/process_manager; thanks ujihisa's patches!)
+* quickrun (runner/concurrent_process; thanks ujihisa's patches!)
 * rhysd/unite-ruby-require (thanks ujihisa's patches!)
-* ujihisa/vim-ref (まだpullreqできるレベルに安定してない)
+* ujihisa/neoclojure (also provides quickrun runner and vim-ref source)
 * ujihisa/unite-build (under development; work in progress)
 
 ### Process
-* raa0121/vim-ulilith(Process.has_vimproc)
+* raa0121/vim-ulilith (`Process.has_vimproc`)
