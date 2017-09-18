@@ -1,6 +1,9 @@
 ## Module names
 
-モジュール名は大文字で始まる `CamelCase` を用いる。階層を `.` で区切ることができる。
+Module names should be [CamelCase](https://en.wikipedia.org/wiki/Camel_case).
+Namespaces should be separated by `.`
+
+For example:
 
 ```
 Data.String
@@ -9,21 +12,23 @@ Web.HTTP
 
 ## File names
 
-ファイル名はモジュール名と同じものを使う。モジュールの階層構造とディレクトリが一致するようにする。
+Files should be locate under the `autoload/vital/__latest__` diectory.
+File names should be equal to the module name.
+The directory structure should follow the namespace of the module.
+
+For example:
 
 ```
-autoload/vital/__latest__/Data/String.vim
-autoload/vital/__latest__/Web/HTTP.vim
+autoload/vital/__latest__/Data/String.vim (Module name: Data.String)
+autoload/vital/__latest__/Web/HTTP.vim (Module name: Web.HTTP)
 ```
 
 ## Function names
 
-関数名には `snake_case` を使用する。
+Use [snake_case](https://en.wikipedia.org/wiki/Snake_case) like:
 
 ```
 Data.String.common_head
 ```
 
-こうすることでモジュール名と関数名の違いが明確になる。
-
-また、`private` な関数は `_` で始める。これは習慣ではなく `vital` の仕様である。つまり、`_` で始めることでその関数は `private` になる。
+To make a private function, start the function name from `_` then the function won't be exposed.
