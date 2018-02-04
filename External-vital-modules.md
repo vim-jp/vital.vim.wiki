@@ -55,7 +55,8 @@ For example, A `Foo` module has:
 |         +- __{name}__/
 |              Foo.vim
 +- doc/
-|    +- vital-foo.txt
+|    +- vital/
+|         +- Foo.txt
 ```
 
 These files are:
@@ -65,7 +66,7 @@ These files are:
     This file has any functions you want to export as you like.
     All functions must be script local, vital loader will export all alphabetical prefixed functions and won't export all `_` prefixed functions.
 
-* doc/vital-foo.txt
+* doc/vital/Foo.txt
 
     This is a normal vim's help file.
 
