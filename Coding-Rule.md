@@ -160,3 +160,12 @@ endfunction
 ## object-orientedなインタフェースを提供するか (例: `new`して得た辞書がいろいろ関数を所持している)
 
 必然性があるときのみ提供し、そうでないときはベタな関数を提供する (どうせ名前空間があるので)。
+
+## How to check if the runtime OS is Windows
+
+Use `has('win32')`.
+
+Do not use something like `has('win16') || has('win32') || has('win64') || has('win95')`, because
+
+* win32 covers win64; when `has('win16') == 1` it's guaranteed to `has('win32') == 1`.
+* win16 and win95 do not exist; they've been removed in the past.
