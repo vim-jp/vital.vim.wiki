@@ -167,5 +167,5 @@ Use `has('win32')`.
 
 Do not use something like `has('win16') || has('win32') || has('win64') || has('win95')`, because
 
-* win32 covers win64; when `has('win16') == 1` it's guaranteed to `has('win32') == 1`.
-* win16 and win95 do not exist; they've been removed in the past.
+* win32 covers win64; when `has('win32') == 1` it's guaranteed to `has('win64') == 1`.
+* win16 and win95 no longer exist; they've been removed in the past.
