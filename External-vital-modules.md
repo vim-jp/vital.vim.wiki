@@ -12,6 +12,7 @@ The following external vital modules are also available. Feel free to edit this 
 - [osyo-manga/vital-unlocker](https://github.com/osyo-manga/vital-unlocker) A library for helping to store/restore configurations
 - [rhysd/vital-color-echo](https://github.com/rhysd/vital-color-echo) A library to echo ANSI colored text
 - [syngan/vital-regdict](https://github.com/syngan/vital-regdict) A dictionary manipulation library by regex of key names
+- [tsuyoshicho/vital-codec](https://github.com/tsuyoshicho/vital-codec) vital module for Encode/Decode logics
 
 ## How to use external vital module
 
