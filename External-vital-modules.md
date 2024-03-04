@@ -7,6 +7,7 @@ The following external vital modules are also available. Feel free to edit this 
 - [lambdalisue/vital-ArgumentParser](https://github.com/lambdalisue/vital-ArgumentParser) An enhanced argument (option) parser
 - [lambdalisue/vital-Whisky](https://github.com/lambdalisue/vital-Whisky) External vital module collection
 - [lambdalisue/vital-Rx](https://github.com/lambdalisue/vital-Rx) ReactiveX written in pure Vim script
+- [mityu/vital-vim9context](https://github.com/mityu/vital-vim9context) Check if code is written in legacy Vim script or Vim9 script.
 - [osyo-manga/vital-over](https://github.com/osyo-manga/vital-over) A command line framework
 - [osyo-manga/vital-reunions](https://github.com/osyo-manga/vital-reunions) Async processing frame work
 - [osyo-manga/vital-unlocker](https://github.com/osyo-manga/vital-unlocker) A library for helping to store/restore configurations
